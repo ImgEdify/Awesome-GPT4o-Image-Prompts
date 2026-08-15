@@ -6,7 +6,7 @@ A curated collection of GPT-4o image generation prompts. This repository aims to
 
 Discover more creative prompts and tools at [ImgEdify](https://ImgEdify.com/explore).
 
-- [Emu](https://image.tinchak0207.xyz) - Online GPT Image 2 & Nano Banana Pro image generator, no API key or relay setup required
+- [Eimu](https://eimu.art) - Online GPT Image 2 & Nano Banana Pro image generator, no API key or relay setup required
 
 [English](./README.md) | [中文](./README.zh-CN.md)
 
